@@ -4,6 +4,7 @@ pydantic
 starlette
 fastapi
 aiomysql
+alembic
 swagger-theme-toggle
 uvicorn
 python-multipart

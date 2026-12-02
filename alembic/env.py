@@ -8,9 +8,7 @@ from sqlalchemy.ext.asyncio import async_engine_from_config
 from alembic import context
 
 # ========== 这里改成你自己模型文件的 Base ==========
-# from models import Product,Stud
-# target_metadata = [Product.metadata,Stud.metadata]
-from app.models import Base
+from app.models.models import Base
 target_metadata = Base.metadata
 # ==================================================
 
