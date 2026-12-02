@@ -1,0 +1,7 @@
+# 自动处理大多数文本文件的换行符
+* text=auto
+
+# 对于特定脚本，强制指定换行符，避免在 Windows 上执行出错
+*.sh text eol=lf
+*.bat text eol=crlf
+*.ps1 text eol=crlf

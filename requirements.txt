@@ -1,0 +1,11 @@
+pydantic-settings
+sqlalchemy[asyncio]
+pydantic
+starlette
+fastapi
+aiomysql
+swagger-theme-toggle
+uvicorn
+python-multipart
+pwdlib[argon2]
+pyjwt

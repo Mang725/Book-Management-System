@@ -1,0 +1,131 @@
+# ============================================================
+# IDE / 编辑器
+# ============================================================
+# JetBrains (IntelliJ / PyCharm / WebStorm / GoLand / CLion ...)
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+.idea_modules/
+
+# ============================================================
+# 通用：日志、缓存、临时、环境变量
+# ============================================================
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+*.pid
+*.seed
+*.pid.lock
+*.tmp
+*.temp
+.cache/
+.tmp/
+.temp/
+*.bak
+*.orig
+*.rej
+
+# 环境变量 / 密钥（强烈建议忽略）
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.*
+credentials.*
+config/secrets.*
+
+# 覆盖率报告
+coverage/
+.nyc_output/
+*.lcov
+*.coverage
+.coverage.*
+
+# ============================================================
+# Python
+# ============================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+.venv/
+venv/
+env/
+ENV/
+.python-version
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.ruff_cache/
+.pyre/
+.pytype/
+cython_debug/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ============================================================
+# 数据库 / 数据文件
+# ============================================================
+*.sqlite
+*.sqlite3
+*.db
+*.db3
+*.mdb
+*.dump
+*.bak
+*.sql.gz
+dump.rdb
+*.rdb
+
+# ============================================================
+# Docker
+# ============================================================
+.dockerignore
+docker-compose.override.yml
+
+# ============================================================
+# 其他常见
+# ============================================================
+*.csproj.user
+*.sln.iml
+*.sublime-workspace
+.nyc_output/
+.eslintrc.cache
+*.hprof
+*.threaddump
+*.dump
+.vscode-test
